@@ -178,6 +178,12 @@
     }
 }
 
+@media (max-width:991px) {
+    .layout:not(:has(> :nth-child(3))) {
+        grid-template-columns: unset;
+    }
+}
+
 @media (max-width: 899px) {
     .layout {
         grid-template-columns: minmax(0, 1fr);
