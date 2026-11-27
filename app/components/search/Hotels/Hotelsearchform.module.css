@@ -1,0 +1,48 @@
+.form {
+    width: 100%;
+}
+
+.row {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.25fr) minmax(160px, auto);
+    align-items: stretch;
+    gap: 12px;
+}
+
+.submit {
+    min-width: 0;
+}
+
+/* search button is as tall as the boxed fields */
+.submit :global(.btn) {
+    height: 100%;
+    min-height: 68px;
+    font-size: 15px;
+}
+
+.error {
+    margin: 14px 0 0;
+    color: var(--danger);
+    font-size: 13px;
+    font-weight: var(--weight-medium);
+    line-height: 1.4;
+}
+
+@media (max-width: 1100px) {
+    .row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .row> :first-child,
+    .submit {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

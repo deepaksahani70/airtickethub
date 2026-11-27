@@ -1,0 +1,222 @@
+.section {
+    padding: var(--space-12) 0;
+    background: var(--gradient-section);
+}
+
+.head {
+    max-width: 760px;
+    margin-bottom: var(--space-8);
+}
+
+.title {
+    font-size: clamp(24px, 2.8vw, 34px);
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+}
+
+.intro {
+    margin: 12px 0 0;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+/* ---------- highlight tiles ---------- */
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+    margin-bottom: var(--space-10);
+}
+
+.tile {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: var(--space-5);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-xs);
+}
+
+.tileIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-sm);
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 21px;
+}
+
+.tileTitle {
+    margin-bottom: 4px;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 1.35;
+}
+
+.tileText {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+/* ---------- layout ---------- */
+
+.layout {
+    display: block;
+}
+
+.withAside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    align-items: start;
+    gap: var(--space-12);
+}
+
+.aside {
+    position: sticky;
+    top: var(--space-6);
+}
+
+/* ---------- rich text (no global CSS needed) ---------- */
+
+.body {
+    max-width: 780px;
+}
+
+.body h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: var(--space-8) 0 var(--space-3);
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 1.35;
+}
+
+.body h3::before {
+    flex-shrink: 0;
+    width: 4px;
+    height: 20px;
+    border-radius: 4px;
+    background: var(--secondary);
+    content: "";
+}
+
+.body>h3:first-child {
+    margin-top: 0;
+}
+
+.body p {
+    margin: 0 0 var(--space-4);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.body strong {
+    color: var(--text-dark);
+    font-weight: var(--weight-semibold);
+}
+
+.body a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.body ul,
+.body ol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 0 var(--space-4);
+}
+
+.body li {
+    position: relative;
+    padding-left: 32px;
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.body li::before {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    content: "";
+}
+
+/* bullets = check marks */
+.body ul li::before {
+    background: var(--primary-light) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.4 2.4 4.6-5' fill='none' stroke='%231264d6' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+
+/* numbered list = real steps */
+.body ol {
+    counter-reset: step;
+}
+
+.body ol li {
+    counter-increment: step;
+}
+
+.body ol li::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--navy);
+    color: var(--text-white);
+    font-size: 12px;
+    font-weight: var(--weight-bold);
+    line-height: 1;
+    content: counter(step);
+}
+
+.callout {
+    margin: var(--space-6) 0 0;
+    padding: var(--space-4) var(--space-5);
+    border-left: 4px solid var(--secondary);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    background: var(--secondary-soft);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 991px) {
+    .withAside {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-8);
+    }
+
+    .aside {
+        position: static;
+    }
+}
+
+@media (max-width: 767px) {
+    .section {
+        padding: var(--space-10) 0;
+    }
+
+    .highlights {
+        grid-template-columns: minmax(0, 1fr);
+        margin-bottom: var(--space-8);
+    }
+
+    .body h3 {
+        font-size: 18px;
+    }
+}

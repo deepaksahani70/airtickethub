@@ -1,0 +1,121 @@
+.section {
+    padding-bottom: var(--space-10);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+
+.tile {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background: var(--gradient-primary);
+    color: var(--text-white);
+    box-shadow: var(--shadow-card);
+}
+
+.tile:hover {
+    color: var(--text-white);
+}
+
+.image {
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.tile:hover .image {
+    transform: scale(1.06);
+}
+
+.shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 31, 51, 0) 45%, rgba(10, 31, 51, 0.78) 100%);
+}
+
+.info {
+    position: absolute;
+    right: 52px;
+    bottom: 12px;
+    left: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 15px;
+    font-weight: var(--weight-bold);
+    line-height: 1.25;
+}
+
+.name svg {
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.count {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+}
+
+.arrow {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--primary);
+    font-size: 16px;
+    transition: var(--transition);
+}
+
+.tile:hover .arrow {
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+@media (max-width: 1199px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* mobile: swipeable row */
+@media (max-width: 767px) {
+    .section {
+        padding-bottom: var(--space-8);
+    }
+
+    .grid {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 68%;
+        grid-template-columns: none;
+        gap: var(--space-3);
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .tile {
+        scroll-snap-align: start;
+    }
+}

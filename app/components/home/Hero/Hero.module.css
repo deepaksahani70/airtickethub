@@ -1,0 +1,116 @@
+/* The search card overlaps the bottom of the banner (see .searchWrap) */
+
+.hero {
+    position: relative;
+    z-index: 20;
+    /* calendar / dropdowns must sit above the next sections */
+    margin-bottom: 64px;
+    padding-top: 56px;
+}
+
+.bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background: var(--navy);
+}
+
+.image {
+    object-fit: cover;
+    object-position: right center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(10, 31, 51, 0.78) 0%,
+            rgba(16, 42, 67, 0.45) 42%,
+            rgba(16, 42, 67, 0) 75%);
+}
+
+/* flow-root: stops the negative margin of .searchWrap from collapsing */
+.content {
+    position: relative;
+    z-index: 1;
+    display: flow-root;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 18px;
+    font-style: italic;
+    font-weight: var(--weight-regular);
+}
+
+.title {
+    max-width: 640px;
+    color: var(--text-white);
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: var(--weight-extrabold);
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+}
+
+.accent {
+    color: var(--secondary);
+}
+
+.points {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 6px;
+    margin: 20px 0 36px;
+}
+
+.points li {
+    padding: 0 16px;
+    color: var(--text-white);
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    line-height: 1.2;
+}
+
+.points li:first-child {
+    padding-left: 0;
+}
+
+.points li+li {
+    border-left: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.searchWrap {
+    margin-bottom: -64px;
+}
+
+@media (max-width: 767px) {
+    .hero {
+        margin-bottom: 40px;
+        padding-top: 36px;
+    }
+
+    .eyebrow {
+        font-size: 15px;
+    }
+
+    .points {
+        margin: 14px 0 26px;
+    }
+
+    .points li {
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+    .searchWrap {
+        margin-bottom: -40px;
+    }
+
+    .overlay {
+        background: linear-gradient(180deg,
+                rgba(10, 31, 51, 0.7) 0%,
+                rgba(16, 42, 67, 0.45) 100%);
+    }
+}

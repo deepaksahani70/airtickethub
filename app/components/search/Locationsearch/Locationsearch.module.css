@@ -1,0 +1,116 @@
+.input {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+}
+
+.input::placeholder {
+    color: var(--text-placeholder);
+    font-weight: var(--weight-medium);
+}
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: var(--z-dropdown);
+    width: 340px;
+    max-width: calc(100vw - 32px);
+    max-height: 372px;
+    padding: 6px;
+    overflow-y: auto;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-lg);
+    animation: dropdownIn 0.2s ease;
+}
+
+.heading {
+    padding: 8px 10px 6px;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: var(--weight-bold);
+}
+
+.empty {
+    padding: 14px 10px;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 9px 10px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.optionActive {
+    background: var(--primary-light);
+}
+
+.optionIcon {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    font-size: 18px;
+}
+
+.optionText {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 2px;
+}
+
+.optionCity {
+    overflow: hidden;
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.optionAirport {
+    overflow: hidden;
+    color: var(--text-muted);
+    font-size: 11px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.code {
+    flex-shrink: 0;
+    padding: 3px 8px;
+    border-radius: var(--radius-xs);
+    background: var(--bg-light);
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: var(--weight-bold);
+}
+
+@keyframes dropdownIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 767px) {
+    .dropdown {
+        width: 100%;
+    }
+}

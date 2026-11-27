@@ -1,0 +1,506 @@
+{
+ "_note": "DUMMY data. Each city gets every template once (names/areas are fictional). price = per night at priceFactor 1.",
+ "cities": {
+  "Goa": {
+   "state": "Goa",
+   "factor": 1.1,
+   "coastal": true,
+   "areas": [
+    "Calangute",
+    "Candolim",
+    "Baga",
+    "Anjuna",
+    "Palolem"
+   ]
+  },
+  "Mumbai": {
+   "state": "Maharashtra",
+   "factor": 1.25,
+   "coastal": true,
+   "areas": [
+    "Colaba",
+    "Bandra",
+    "Juhu",
+    "Andheri",
+    "Powai"
+   ]
+  },
+  "Delhi": {
+   "state": "Delhi",
+   "factor": 1.1,
+   "coastal": false,
+   "areas": [
+    "Connaught Place",
+    "Aerocity",
+    "Karol Bagh",
+    "Paharganj",
+    "Saket"
+   ]
+  },
+  "Jaipur": {
+   "state": "Rajasthan",
+   "factor": 0.95,
+   "coastal": false,
+   "areas": [
+    "C-Scheme",
+    "Bani Park",
+    "MI Road",
+    "Amer Road",
+    "Malviya Nagar"
+   ]
+  },
+  "Bengaluru": {
+   "state": "Karnataka",
+   "factor": 1.1,
+   "coastal": false,
+   "areas": [
+    "MG Road",
+    "Indiranagar",
+    "Koramangala",
+    "Whitefield",
+    "Airport Road"
+   ]
+  },
+  "Manali": {
+   "state": "Himachal Pradesh",
+   "factor": 0.9,
+   "coastal": false,
+   "areas": [
+    "Old Manali",
+    "Mall Road",
+    "Vashisht",
+    "Solang",
+    "Naggar"
+   ]
+  },
+  "Udaipur": {
+   "state": "Rajasthan",
+   "factor": 1.0,
+   "coastal": false,
+   "areas": [
+    "Lake Pichola",
+    "City Palace Road",
+    "Fateh Sagar",
+    "Hiran Magri",
+    "Ambamata"
+   ]
+  },
+  "Dubai": {
+   "state": "UAE",
+   "factor": 2.4,
+   "coastal": true,
+   "areas": [
+    "Downtown",
+    "Marina",
+    "Deira",
+    "JBR",
+    "Business Bay"
+   ]
+  },
+  "Hyderabad": {
+   "state": "Telangana",
+   "factor": 1.0,
+   "coastal": false,
+   "areas": [
+    "Banjara Hills",
+    "HITEC City",
+    "Jubilee Hills",
+    "Secunderabad",
+    "Gachibowli"
+   ]
+  },
+  "Chennai": {
+   "state": "Tamil Nadu",
+   "factor": 1.0,
+   "coastal": true,
+   "areas": [
+    "T Nagar",
+    "Anna Salai",
+    "Mylapore",
+    "OMR",
+    "Egmore"
+   ]
+  },
+  "Kolkata": {
+   "state": "West Bengal",
+   "factor": 0.95,
+   "coastal": false,
+   "areas": [
+    "Park Street",
+    "Salt Lake",
+    "New Town",
+    "Ballygunge",
+    "Howrah"
+   ]
+  },
+  "Shimla": {
+   "state": "Himachal Pradesh",
+   "factor": 0.9,
+   "coastal": false,
+   "areas": [
+    "Mall Road",
+    "The Ridge",
+    "Chotta Shimla",
+    "Sanjauli",
+    "Kufri"
+   ]
+  },
+  "Kochi": {
+   "state": "Kerala",
+   "factor": 0.95,
+   "coastal": true,
+   "areas": [
+    "Fort Kochi",
+    "Marine Drive",
+    "Edappally",
+    "Willingdon Island",
+    "Kakkanad"
+   ]
+  },
+  "Varanasi": {
+   "state": "Uttar Pradesh",
+   "factor": 0.8,
+   "coastal": false,
+   "areas": [
+    "Assi Ghat",
+    "Dashashwamedh",
+    "Cantt",
+    "Godowlia",
+    "Sigra"
+   ]
+  },
+  "Rishikesh": {
+   "state": "Uttarakhand",
+   "factor": 0.8,
+   "coastal": false,
+   "areas": [
+    "Laxman Jhula",
+    "Tapovan",
+    "Ram Jhula",
+    "Muni Ki Reti",
+    "Shivpuri"
+   ]
+  },
+  "Bali": {
+   "state": "Indonesia",
+   "factor": 1.8,
+   "coastal": true,
+   "areas": [
+    "Seminyak",
+    "Ubud",
+    "Kuta",
+    "Nusa Dua",
+    "Canggu"
+   ]
+  },
+  "Singapore": {
+   "state": "Singapore",
+   "factor": 3.0,
+   "coastal": true,
+   "areas": [
+    "Marina Bay",
+    "Orchard",
+    "Sentosa",
+    "Chinatown",
+    "Little India"
+   ]
+  },
+  "London": {
+   "state": "United Kingdom",
+   "factor": 3.6,
+   "coastal": false,
+   "areas": [
+    "Westminster",
+    "Kensington",
+    "Soho",
+    "Canary Wharf",
+    "Camden"
+   ]
+  }
+ },
+ "aliases": {
+  "new delhi": "Delhi",
+  "delhi ncr": "Delhi",
+  "bangalore": "Bengaluru",
+  "bombay": "Mumbai",
+  "calcutta": "Kolkata",
+  "madras": "Chennai",
+  "cochin": "Kochi",
+  "benares": "Varanasi",
+  "banaras": "Varanasi"
+ },
+ "amenityLabels": {
+  "wifi": "Free WiFi",
+  "pool": "Swimming Pool",
+  "spa": "Spa",
+  "gym": "Gym",
+  "breakfast": "Breakfast Included",
+  "parking": "Free Parking",
+  "restaurant": "Restaurant",
+  "ac": "Air Conditioning",
+  "kitchen": "Kitchen"
+ },
+ "templates": [
+  {
+   "id": "h01",
+   "kind": "Grand Palace",
+   "namePattern": "{city} Grand Palace",
+   "stars": 5,
+   "basePrice": 9800,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "pool",
+    "spa",
+    "gym",
+    "breakfast",
+    "parking",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.7,
+   "reviews": 2200
+  },
+  {
+   "id": "h02",
+   "kind": "Royal Residency",
+   "namePattern": "The Royal Residency",
+   "stars": 5,
+   "basePrice": 8200,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "pool",
+    "gym",
+    "breakfast",
+    "parking",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.6,
+   "reviews": 1800
+  },
+  {
+   "id": "h03",
+   "kind": "Seaside Resort",
+   "namePattern": "{area} Beach Resort",
+   "stars": 4,
+   "basePrice": 6400,
+   "propertyType": "resort",
+   "amenities": [
+    "wifi",
+    "pool",
+    "spa",
+    "breakfast",
+    "parking",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.5,
+   "reviews": 1500
+  },
+  {
+   "id": "h04",
+   "kind": "Business Inn",
+   "namePattern": "{area} Business Inn",
+   "stars": 4,
+   "basePrice": 4200,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "gym",
+    "breakfast",
+    "parking",
+    "ac"
+   ],
+   "rating": 4.2,
+   "reviews": 950
+  },
+  {
+   "id": "h05",
+   "kind": "Comfort Suites",
+   "namePattern": "Comfort Suites {area}",
+   "stars": 4,
+   "basePrice": 5000,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "gym",
+    "breakfast",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.3,
+   "reviews": 1100
+  },
+  {
+   "id": "h06",
+   "kind": "Heritage Haveli",
+   "namePattern": "Heritage Haveli {city}",
+   "stars": 4,
+   "basePrice": 5600,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "pool",
+    "breakfast",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.4,
+   "reviews": 780
+  },
+  {
+   "id": "h07",
+   "kind": "Garden Residency",
+   "namePattern": "Garden Residency",
+   "stars": 3,
+   "basePrice": 2900,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "breakfast",
+    "parking",
+    "ac"
+   ],
+   "rating": 4.0,
+   "reviews": 640
+  },
+  {
+   "id": "h08",
+   "kind": "City Stay",
+   "namePattern": "City Stay {area}",
+   "stars": 3,
+   "basePrice": 2400,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "breakfast",
+    "ac"
+   ],
+   "rating": 3.9,
+   "reviews": 520
+  },
+  {
+   "id": "h09",
+   "kind": "Serviced Apartments",
+   "namePattern": "{area} Serviced Apartments",
+   "stars": 3,
+   "basePrice": 3400,
+   "propertyType": "apartment",
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "parking",
+    "ac"
+   ],
+   "rating": 4.1,
+   "reviews": 430
+  },
+  {
+   "id": "h10",
+   "kind": "Studio Loft",
+   "namePattern": "Studio Loft {area}",
+   "stars": 3,
+   "basePrice": 2800,
+   "propertyType": "apartment",
+   "amenities": [
+    "wifi",
+    "kitchen",
+    "ac"
+   ],
+   "rating": 4.0,
+   "reviews": 310
+  },
+  {
+   "id": "h11",
+   "kind": "Family Homestay",
+   "namePattern": "{area} Family Homestay",
+   "stars": 2,
+   "basePrice": 1500,
+   "propertyType": "homestay",
+   "amenities": [
+    "wifi",
+    "breakfast",
+    "parking"
+   ],
+   "rating": 4.4,
+   "reviews": 260
+  },
+  {
+   "id": "h12",
+   "kind": "Green Homestay",
+   "namePattern": "Green Valley Homestay",
+   "stars": 2,
+   "basePrice": 1300,
+   "propertyType": "homestay",
+   "amenities": [
+    "wifi",
+    "breakfast"
+   ],
+   "rating": 4.3,
+   "reviews": 190
+  },
+  {
+   "id": "h13",
+   "kind": "Guest House",
+   "namePattern": "{area} Guest House",
+   "stars": 2,
+   "basePrice": 1100,
+   "propertyType": "guesthouse",
+   "amenities": [
+    "wifi",
+    "parking"
+   ],
+   "rating": 3.8,
+   "reviews": 210
+  },
+  {
+   "id": "h14",
+   "kind": "Traveller Lodge",
+   "namePattern": "Traveller's Lodge",
+   "stars": 1,
+   "basePrice": 800,
+   "propertyType": "guesthouse",
+   "amenities": [
+    "wifi"
+   ],
+   "rating": 3.5,
+   "reviews": 150
+  },
+  {
+   "id": "h15",
+   "kind": "Budget Rooms",
+   "namePattern": "Budget Rooms {area}",
+   "stars": 2,
+   "basePrice": 1200,
+   "propertyType": "hotel",
+   "amenities": [
+    "wifi",
+    "ac"
+   ],
+   "rating": 3.7,
+   "reviews": 340
+  },
+  {
+   "id": "h16",
+   "kind": "Palm Resort",
+   "namePattern": "Palm Grove Resort & Spa",
+   "stars": 5,
+   "basePrice": 10800,
+   "propertyType": "resort",
+   "amenities": [
+    "wifi",
+    "pool",
+    "spa",
+    "gym",
+    "breakfast",
+    "parking",
+    "restaurant",
+    "ac"
+   ],
+   "rating": 4.8,
+   "reviews": 1400
+  }
+ ]
+}

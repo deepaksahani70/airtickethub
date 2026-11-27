@@ -1,0 +1,247 @@
+[
+    {
+        "code": "NDLS",
+        "name": "New Delhi",
+        "city": "Delhi",
+        "state": "Delhi",
+        "popular": true
+    },
+    {
+        "code": "BCT",
+        "name": "Mumbai Central",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "popular": true
+    },
+    {
+        "code": "HWH",
+        "name": "Howrah Junction",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "popular": true
+    },
+    {
+        "code": "MAS",
+        "name": "Chennai Central",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "popular": true
+    },
+    {
+        "code": "SBC",
+        "name": "KSR Bengaluru City",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "popular": true
+    },
+    {
+        "code": "SC",
+        "name": "Secunderabad Junction",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "popular": true
+    },
+    {
+        "code": "JP",
+        "name": "Jaipur Junction",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "popular": true
+    },
+    {
+        "code": "LKO",
+        "name": "Lucknow Charbagh",
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "popular": true
+    },
+    {
+        "code": "CSMT",
+        "name": "Mumbai CSMT",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "popular": false
+    },
+    {
+        "code": "LTT",
+        "name": "Lokmanya Tilak Terminus",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "popular": false
+    },
+    {
+        "code": "DLI",
+        "name": "Old Delhi",
+        "city": "Delhi",
+        "state": "Delhi",
+        "popular": false
+    },
+    {
+        "code": "NZM",
+        "name": "Hazrat Nizamuddin",
+        "city": "Delhi",
+        "state": "Delhi",
+        "popular": false
+    },
+    {
+        "code": "HYB",
+        "name": "Hyderabad Deccan",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "popular": false
+    },
+    {
+        "code": "PUNE",
+        "name": "Pune Junction",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "popular": false
+    },
+    {
+        "code": "ADI",
+        "name": "Ahmedabad Junction",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "popular": false
+    },
+    {
+        "code": "CNB",
+        "name": "Kanpur Central",
+        "city": "Kanpur",
+        "state": "Uttar Pradesh",
+        "popular": false
+    },
+    {
+        "code": "BSB",
+        "name": "Varanasi Junction",
+        "city": "Varanasi",
+        "state": "Uttar Pradesh",
+        "popular": false
+    },
+    {
+        "code": "PNBE",
+        "name": "Patna Junction",
+        "city": "Patna",
+        "state": "Bihar",
+        "popular": false
+    },
+    {
+        "code": "GKP",
+        "name": "Gorakhpur Junction",
+        "city": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "popular": false
+    },
+    {
+        "code": "ASR",
+        "name": "Amritsar Junction",
+        "city": "Amritsar",
+        "state": "Punjab",
+        "popular": false
+    },
+    {
+        "code": "CDG",
+        "name": "Chandigarh Junction",
+        "city": "Chandigarh",
+        "state": "Chandigarh",
+        "popular": false
+    },
+    {
+        "code": "ALD",
+        "name": "Prayagraj Junction",
+        "city": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "popular": false
+    },
+    {
+        "code": "BPL",
+        "name": "Bhopal Junction",
+        "city": "Bhopal",
+        "state": "Madhya Pradesh",
+        "popular": false
+    },
+    {
+        "code": "NGP",
+        "name": "Nagpur Junction",
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "popular": false
+    },
+    {
+        "code": "MAO",
+        "name": "Madgaon Junction",
+        "city": "Goa",
+        "state": "Goa",
+        "popular": false
+    },
+    {
+        "code": "ERS",
+        "name": "Ernakulam Junction",
+        "city": "Kochi",
+        "state": "Kerala",
+        "popular": false
+    },
+    {
+        "code": "TVC",
+        "name": "Thiruvananthapuram Central",
+        "city": "Thiruvananthapuram",
+        "state": "Kerala",
+        "popular": false
+    },
+    {
+        "code": "GHY",
+        "name": "Guwahati",
+        "city": "Guwahati",
+        "state": "Assam",
+        "popular": false
+    },
+    {
+        "code": "BBS",
+        "name": "Bhubaneswar",
+        "city": "Bhubaneswar",
+        "state": "Odisha",
+        "popular": false
+    },
+    {
+        "code": "JU",
+        "name": "Jodhpur Junction",
+        "city": "Jodhpur",
+        "state": "Rajasthan",
+        "popular": false
+    },
+    {
+        "code": "UDZ",
+        "name": "Udaipur City",
+        "city": "Udaipur",
+        "state": "Rajasthan",
+        "popular": false
+    },
+    {
+        "code": "AGC",
+        "name": "Agra Cantt",
+        "city": "Agra",
+        "state": "Uttar Pradesh",
+        "popular": false
+    },
+    {
+        "code": "HW",
+        "name": "Haridwar Junction",
+        "city": "Haridwar",
+        "state": "Uttarakhand",
+        "popular": false
+    },
+    {
+        "code": "DDN",
+        "name": "Dehradun",
+        "city": "Dehradun",
+        "state": "Uttarakhand",
+        "popular": false
+    },
+    {
+        "code": "JAT",
+        "name": "Jammu Tawi",
+        "city": "Jammu",
+        "state": "Jammu & Kashmir",
+        "popular": false
+    }
+]

@@ -1,0 +1,93 @@
+.form {
+    width: 100%;
+}
+
+.row {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 2.4fr) minmax(0, 1fr) minmax(0, 1.1fr) minmax(160px, auto);
+    align-items: stretch;
+    gap: 12px;
+}
+
+.route {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.swap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--border-medium);
+    border-radius: 50%;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-xs);
+    color: var(--primary);
+    font-size: 16px;
+    transform: translate(-50%, -50%);
+    transition: var(--transition);
+}
+
+.swap:hover {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--text-white);
+    transform: translate(-50%, -50%) rotate(180deg);
+}
+
+.submit {
+    min-width: 0;
+}
+
+.submit :global(.btn) {
+    height: 100%;
+    min-height: 68px;
+    font-size: 15px;
+}
+
+.error {
+    margin: 14px 0 0;
+    color: var(--danger);
+    font-size: 13px;
+    font-weight: var(--weight-medium);
+    line-height: 1.4;
+}
+
+@media (max-width: 1100px) {
+    .row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .route,
+    .submit {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .row,
+    .route {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .swap {
+        top: 74px;
+        right: 16px;
+        left: auto;
+        transform: translateY(-50%);
+    }
+
+    .swap:hover {
+        transform: translateY(-50%) rotate(180deg);
+    }
+}

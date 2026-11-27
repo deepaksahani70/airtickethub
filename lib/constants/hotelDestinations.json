@@ -1,0 +1,196 @@
+[
+    {
+        "id": "c-goa",
+        "type": "city",
+        "name": "Goa",
+        "city": "Goa",
+        "subtitle": "Goa, India",
+        "hotels": 1850,
+        "popular": true
+    },
+    {
+        "id": "c-mumbai",
+        "type": "city",
+        "name": "Mumbai",
+        "city": "Mumbai",
+        "subtitle": "Maharashtra, India",
+        "hotels": 2300,
+        "popular": true
+    },
+    {
+        "id": "c-delhi",
+        "type": "city",
+        "name": "New Delhi",
+        "city": "Delhi",
+        "subtitle": "Delhi, India",
+        "hotels": 2100,
+        "popular": true
+    },
+    {
+        "id": "c-jaipur",
+        "type": "city",
+        "name": "Jaipur",
+        "city": "Jaipur",
+        "subtitle": "Rajasthan, India",
+        "hotels": 1200,
+        "popular": true
+    },
+    {
+        "id": "c-bengaluru",
+        "type": "city",
+        "name": "Bengaluru",
+        "city": "Bengaluru",
+        "subtitle": "Karnataka, India",
+        "hotels": 1600,
+        "popular": true
+    },
+    {
+        "id": "c-manali",
+        "type": "city",
+        "name": "Manali",
+        "city": "Manali",
+        "subtitle": "Himachal Pradesh, India",
+        "hotels": 950,
+        "popular": true
+    },
+    {
+        "id": "c-udaipur",
+        "type": "city",
+        "name": "Udaipur",
+        "city": "Udaipur",
+        "subtitle": "Rajasthan, India",
+        "hotels": 780,
+        "popular": true
+    },
+    {
+        "id": "c-dubai",
+        "type": "city",
+        "name": "Dubai",
+        "city": "Dubai",
+        "subtitle": "United Arab Emirates",
+        "hotels": 1400,
+        "popular": true
+    },
+    {
+        "id": "c-hyderabad",
+        "type": "city",
+        "name": "Hyderabad",
+        "city": "Hyderabad",
+        "subtitle": "Telangana, India",
+        "hotels": 1100,
+        "popular": false
+    },
+    {
+        "id": "c-chennai",
+        "type": "city",
+        "name": "Chennai",
+        "city": "Chennai",
+        "subtitle": "Tamil Nadu, India",
+        "hotels": 900,
+        "popular": false
+    },
+    {
+        "id": "c-kolkata",
+        "type": "city",
+        "name": "Kolkata",
+        "city": "Kolkata",
+        "subtitle": "West Bengal, India",
+        "hotels": 850,
+        "popular": false
+    },
+    {
+        "id": "c-shimla",
+        "type": "city",
+        "name": "Shimla",
+        "city": "Shimla",
+        "subtitle": "Himachal Pradesh, India",
+        "hotels": 700,
+        "popular": false
+    },
+    {
+        "id": "c-kochi",
+        "type": "city",
+        "name": "Kochi",
+        "city": "Kochi",
+        "subtitle": "Kerala, India",
+        "hotels": 640,
+        "popular": false
+    },
+    {
+        "id": "c-varanasi",
+        "type": "city",
+        "name": "Varanasi",
+        "city": "Varanasi",
+        "subtitle": "Uttar Pradesh, India",
+        "hotels": 560,
+        "popular": false
+    },
+    {
+        "id": "c-rishikesh",
+        "type": "city",
+        "name": "Rishikesh",
+        "city": "Rishikesh",
+        "subtitle": "Uttarakhand, India",
+        "hotels": 480,
+        "popular": false
+    },
+    {
+        "id": "c-bali",
+        "type": "city",
+        "name": "Bali",
+        "city": "Bali",
+        "subtitle": "Indonesia",
+        "hotels": 1700,
+        "popular": false
+    },
+    {
+        "id": "c-singapore",
+        "type": "city",
+        "name": "Singapore",
+        "city": "Singapore",
+        "subtitle": "Singapore",
+        "hotels": 900,
+        "popular": false
+    },
+    {
+        "id": "c-london",
+        "type": "city",
+        "name": "London",
+        "city": "London",
+        "subtitle": "United Kingdom",
+        "hotels": 2000,
+        "popular": false
+    },
+    {
+        "id": "h-taj-palace",
+        "type": "hotel",
+        "name": "Sample Grand Palace",
+        "city": "New Delhi",
+        "subtitle": "Sample hotel, New Delhi",
+        "popular": false
+    },
+    {
+        "id": "h-sea-view",
+        "type": "hotel",
+        "name": "Sample Sea View Resort",
+        "city": "Goa",
+        "subtitle": "Sample hotel, Goa",
+        "popular": false
+    },
+    {
+        "id": "h-lake-view",
+        "type": "hotel",
+        "name": "Sample Lake View Inn",
+        "city": "Udaipur",
+        "subtitle": "Sample hotel, Udaipur",
+        "popular": false
+    },
+    {
+        "id": "h-hill-stay",
+        "type": "hotel",
+        "name": "Sample Hill Stay",
+        "city": "Manali",
+        "subtitle": "Sample hotel, Manali",
+        "popular": false
+    }
+]

@@ -1,0 +1,54 @@
+.button {
+    position: relative;
+}
+
+.small {
+    min-height: 40px;
+    padding: 0 16px;
+    font-size: var(--font-xs);
+}
+
+.medium {
+    min-height: var(--button-height);
+    font-size: var(--font-sm);
+}
+
+.large {
+    min-height: 54px;
+    padding: 0 28px;
+    font-size: var(--font-md);
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.loader {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: buttonSpin 0.7s linear infinite;
+}
+
+.button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+    transform: none;
+    box-shadow: none;
+}
+
+@keyframes buttonSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}

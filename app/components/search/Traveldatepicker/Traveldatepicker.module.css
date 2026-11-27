@@ -1,0 +1,154 @@
+.popover {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: var(--z-dropdown);
+    max-width: calc(100vw - 32px);
+    padding: 18px 18px 10px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-lg);
+    animation: popIn 0.2s ease;
+}
+
+.alignRight {
+    right: 0;
+    left: auto;
+}
+
+/* ---------- DayPicker overrides ---------- */
+
+.calendar :global(.rdp-root) {
+    --rdp-accent-color: var(--primary);
+    --rdp-accent-background-color: var(--primary-light);
+    --rdp-day-width: 46px;
+    --rdp-day-height: 44px;
+    --rdp-day_button-width: 46px;
+    --rdp-day_button-height: 44px;
+    --rdp-day_button-border-radius: 10px;
+    --rdp-months-gap: 28px;
+}
+
+.calendar :global(.rdp-month_caption) {
+    color: var(--text-dark);
+    font-family: var(--font-heading), sans-serif;
+    font-size: 15px;
+    font-weight: var(--weight-bold);
+}
+
+.calendar :global(.rdp-weekday) {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+}
+
+.calendar :global(.rdp-day_button) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    border: 1px solid transparent;
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+}
+
+.calendar :global(.rdp-day_button):hover {
+    background: var(--primary-light);
+}
+
+.calendar :global(.rdp-disabled) :global(.rdp-day_button) {
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.calendar :global(.rdp-today):not(:global(.rdp-selected)) :global(.rdp-day_button) {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.calendar :global(.rdp-selected) :global(.rdp-day_button),
+.rangeStart :global(.rdp-day_button),
+.rangeEnd :global(.rdp-day_button) {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+/* .calendar :global(.rdp-selected) .fare,
+.rangeStart .fare,
+.rangeEnd .fare {
+    color: rgba(255, 255, 255, 0.9);
+} */
+
+.calendar :global(.rdp-months) {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 24px;
+}
+
+.calendar :global(.rdp-selected),
+.rangeStart,
+.rangeEnd {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.inRange {
+    background: var(--primary-soft);
+}
+
+
+
+/* 
+.dayNum {
+    line-height: 1;
+}
+
+.fare {
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: var(--weight-medium);
+    line-height: 1;
+}
+
+.fareLow {
+    color: var(--success);
+}
+
+.note {
+    margin: 4px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.4;
+} */
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 767px) {
+
+    .popover,
+    .alignRight {
+        position: fixed;
+        top: 96px;
+        right: 12px;
+        left: 12px;
+        max-width: none;
+        max-height: calc(100dvh - 120px);
+        overflow-y: auto;
+    }
+}

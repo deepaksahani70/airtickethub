@@ -1,0 +1,64 @@
+.card {
+    padding: var(--space-6);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-card);
+}
+
+.cardTitle {
+    margin-bottom: var(--space-4);
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 1.35;
+}
+
+.classes {
+    display: flex;
+    flex-direction: column;
+}
+
+.classRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 12px 0;
+}
+
+.classRow+.classRow {
+    border-top: 1px solid var(--border-light);
+}
+
+.code {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 40px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: var(--radius-xs);
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 12.5px;
+    font-weight: var(--weight-bold);
+}
+
+.classText {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+}
+
+.classText strong {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+}
+
+.classText span {
+    color: var(--text-light);
+    font-size: 12.5px;
+    line-height: 1.5;
+}

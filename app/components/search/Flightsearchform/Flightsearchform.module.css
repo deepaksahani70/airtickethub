@@ -1,0 +1,202 @@
+.form {
+    width: 100%;
+}
+
+/* ---------- Trip type (One Way / Round Trip / Multi City) ---------- */
+
+.tripTabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tripTab {
+    height: 36px;
+    padding: 0 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-pill);
+    background: var(--bg-white);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    transition: var(--transition);
+}
+
+.tripTab:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.tripTabActive,
+.tripTabActive:hover {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+/* ---------- One way / Round trip row ---------- */
+
+.row {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 2.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.1fr) minmax(150px, auto);
+    align-items: end;
+    gap: 12px;
+}
+
+.route {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* label (17px) + gap (6px) + half of the input height */
+.swap {
+    position: absolute;
+    top: calc(23px + var(--input-height) / 2);
+    left: 50%;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--border-medium);
+    border-radius: 50%;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-xs);
+    color: var(--primary);
+    font-size: 15px;
+    transform: translate(-50%, -50%);
+    transition: var(--transition);
+}
+
+.swap:hover {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--text-white);
+    transform: translate(-50%, -50%) rotate(180deg);
+}
+
+.submit {
+    min-width: 0;
+}
+
+.error {
+    margin: 14px 0 0;
+    color: var(--danger);
+    font-size: 13px;
+    font-weight: var(--weight-medium);
+    line-height: 1.4;
+}
+
+/* ---------- Multi city ---------- */
+
+.legs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.legRow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) 44px;
+    align-items: end;
+    gap: 12px;
+}
+
+.legAction {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--input-height);
+}
+
+.removeLeg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--danger-light);
+    color: var(--danger);
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.removeLeg:hover {
+    background: var(--danger);
+    color: var(--text-white);
+}
+
+.addLeg {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding: 0;
+    background: transparent;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+}
+
+.addLeg:hover:not(:disabled) {
+    color: var(--primary-dark);
+}
+
+.addLeg:disabled {
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.multiFooter {
+    display: grid;
+    grid-template-columns: minmax(0, 260px) minmax(150px, 200px);
+    align-items: end;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1100px) {
+    .row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .route,
+    .submit {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .row,
+    .route,
+    .legRow,
+    .multiFooter {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* swap sits between the stacked From and To fields */
+    .swap {
+        top: calc(23px + var(--input-height) + 6px);
+        right: 16px;
+        left: auto;
+        transform: translateY(-50%);
+    }
+
+    .swap:hover {
+        transform: translateY(-50%) rotate(180deg);
+    }
+
+    .legAction {
+        justify-content: flex-end;
+        height: auto;
+    }
+}

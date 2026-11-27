@@ -1,0 +1,36 @@
+.card {
+    padding: var(--space-6);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xs);
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+/* global h2 is big - override */
+.title {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin: 0;
+    font-size: var(--font-lg);
+    line-height: var(--line-heading);
+    color: var(--text-dark);
+}
+
+.title svg {
+    color: var(--primary);
+}
+
+@media (max-width: 575px) {
+    .card {
+        padding: var(--space-4);
+    }
+}

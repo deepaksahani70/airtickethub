@@ -1,0 +1,136 @@
+.popover {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: var(--z-dropdown);
+    width: 300px;
+    max-width: calc(100vw - 32px);
+    padding: 16px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-lg);
+    animation: popIn 0.2s ease;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+}
+
+.rowText {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.rowTitle {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+}
+
+.rowHint {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.counterButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--border-medium);
+    border-radius: 50%;
+    background: var(--bg-white);
+    color: var(--primary);
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.counterButton:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.counterButton:disabled {
+    border-color: var(--border);
+    color: var(--text-placeholder);
+    cursor: not-allowed;
+}
+
+.count {
+    min-width: 16px;
+    color: var(--text-dark);
+    font-size: 15px;
+    font-weight: var(--weight-bold);
+    text-align: center;
+}
+
+.limit {
+    margin: 6px 0 14px;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.groupLabel {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+}
+
+.cabins {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.cabin {
+    height: 34px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-pill);
+    background: var(--bg-white);
+    color: var(--text);
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+    transition: var(--transition);
+}
+
+.cabin:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.cabinActive,
+.cabinActive:hover {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

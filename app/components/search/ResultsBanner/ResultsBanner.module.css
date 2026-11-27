@@ -1,0 +1,100 @@
+.banner {
+    position: relative;
+    padding: var(--space-8) 0 var(--space-6);
+    margin-bottom: var(--overlap); /* room for the card that hangs below the banner */
+    color: var(--text-white);
+    background: var(--gradient-hero);
+}
+
+.image,
+.shade {
+    position: absolute;
+    inset: 0;
+}
+
+.image {
+    background-position: center;
+    background-size: cover;
+}
+
+.shade {
+    background: linear-gradient(90deg, rgba(10, 31, 51, 0.88), rgba(18, 100, 214, 0.55));
+}
+
+.inner {
+    position: relative;
+    display: grid;
+    gap: var(--space-3);
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    width: fit-content;
+    font-size: var(--font-sm);
+    font-weight: var(--weight-semibold);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.back:hover {
+    color: var(--text-white);
+}
+
+.titleRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+/* global h1 is big - override */
+.title {
+    margin: 0;
+    font-size: var(--font-2xl);
+    line-height: var(--line-heading);
+    color: var(--text-white);
+}
+
+.badge {
+    padding: 4px 12px;
+    font-size: var(--font-xs);
+    font-weight: var(--weight-bold);
+    color: var(--text-white);
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-pill);
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+    padding: 0;
+    font-size: var(--font-sm);
+    color: rgba(255, 255, 255, 0.88);
+    list-style: none;
+}
+
+.slot {
+    position: relative;
+    margin-bottom: calc(var(--overlap) * -1 - var(--space-6));
+    margin-top: var(--space-5);
+}
+
+.slotCard {
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-search);
+}
+
+@media (max-width: 767px) {
+    .banner {
+        padding-top: var(--space-6);
+    }
+
+    .title {
+        font-size: var(--font-xl);
+    }
+}

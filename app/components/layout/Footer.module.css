@@ -1,0 +1,247 @@
+.footer {
+    background: var(--gradient-dark);
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: var(--space-10);
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-10);
+}
+
+/* ---------- brand ---------- */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logoMark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    font-size: 30px;
+    transform: rotate(-8deg);
+}
+
+.logoText {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logoText strong {
+    color: var(--text-white);
+    font-family: var(--font-heading), sans-serif;
+    font-size: 20px;
+    font-weight: var(--weight-extrabold);
+    letter-spacing: -0.6px;
+}
+
+.logoText small {
+    margin-top: 4px;
+    color: var(--secondary);
+    font-size: 9px;
+    font-weight: var(--weight-medium);
+}
+
+.about {
+    max-width: 300px;
+    margin: 16px 0 20px;
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    color: var(--text-white);
+    font-size: 15px;
+}
+
+.social:hover {
+    border-color: var(--secondary);
+    background: var(--secondary);
+    color: var(--text-white);
+}
+
+/* ---------- link columns ---------- */
+
+.heading {
+    margin-bottom: 16px;
+    color: var(--text-white);
+    font-family: var(--font-heading), sans-serif;
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+}
+
+.link:hover {
+    color: var(--text-white);
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+}
+
+.contact svg {
+    flex-shrink: 0;
+    color: var(--secondary);
+    font-size: 15px;
+}
+
+/* ---------- payments ---------- */
+
+.payments {
+    margin-top: 20px;
+    padding: 12px 16px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: var(--radius-md);
+}
+
+.paymentsTitle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: var(--text-white);
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+}
+
+.paymentsTitle svg {
+    color: var(--warning);
+    font-size: 16px;
+}
+
+.logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.visa {
+    color: #5b9bff;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: var(--weight-extrabold);
+    letter-spacing: 0.5px;
+}
+
+.mastercard {
+    display: inline-flex;
+    align-items: center;
+}
+
+.mastercard i {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #eb001b;
+}
+
+.mastercard i+i {
+    margin-left: -7px;
+    background: rgba(247, 158, 27, 0.9);
+}
+
+.rupay {
+    color: #ffffff;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: var(--weight-extrabold);
+}
+
+.upi {
+    color: #f58220;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: var(--weight-extrabold);
+}
+
+/* ---------- bottom bar ---------- */
+
+.bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.bottomInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.copy,
+.tagline {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 12px;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 991px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+        padding-top: var(--space-10);
+    }
+}
+
+@media (max-width: 767px) {
+    .brand {
+        grid-column: 1 / -1;
+    }
+
+    .about {
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-8);
+    }
+
+    .bottomInner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,105 @@
+{
+ "_note": "DUMMY offers. Replace with API data; keep these fields.",
+ "offers": [
+  {
+   "id": "flynow",
+   "category": "flights",
+   "code": "FLYNOW",
+   "title": "Flat 12% off on domestic flights",
+   "description": "Up to Rs 1,200 off on your first domestic booking. Valid on all airlines.",
+   "badge": "12% OFF",
+   "condition": "Min booking Rs 3,000",
+   "validTill": "31 Dec 2026"
+  },
+  {
+   "id": "intlfly",
+   "category": "flights",
+   "code": "INTLFLY",
+   "title": "Rs 3,000 off on international flights",
+   "description": "Save on flights to Dubai, Singapore, Bangkok and more.",
+   "badge": "Rs 3,000 OFF",
+   "condition": "Min booking Rs 25,000",
+   "validTill": "31 Jan 2027"
+  },
+  {
+   "id": "early15",
+   "category": "flights",
+   "code": "EARLY15",
+   "title": "Book 15 days early, save 15%",
+   "description": "Plan ahead and get 15% off on flights booked 15+ days before travel.",
+   "badge": "15% OFF",
+   "condition": "Max discount Rs 1,800",
+   "validTill": "15 Dec 2026"
+  },
+  {
+   "id": "stay20",
+   "category": "hotels",
+   "code": "STAY20",
+   "title": "Flat 20% off on hotels",
+   "description": "Stay more, save more across 5,000+ hotels in India.",
+   "badge": "20% OFF",
+   "condition": "Min booking Rs 2,500",
+   "validTill": "31 Dec 2026"
+  },
+  {
+   "id": "goa25",
+   "category": "hotels",
+   "code": "GOA25",
+   "title": "Goa getaway - up to 25% off",
+   "description": "Beach resorts and villas at special prices for Goa stays.",
+   "badge": "25% OFF",
+   "condition": "Valid for 2+ nights",
+   "validTill": "28 Feb 2027"
+  },
+  {
+   "id": "luxe10",
+   "category": "hotels",
+   "code": "LUXE10",
+   "title": "Extra 10% off on 5-star stays",
+   "description": "Luxury hotels and resorts with free breakfast on select properties.",
+   "badge": "10% OFF",
+   "condition": "Max discount Rs 4,000",
+   "validTill": "31 Jan 2027"
+  },
+  {
+   "id": "traineasy",
+   "category": "trains",
+   "code": "TRAINEASY",
+   "title": "Rs 100 off on train tickets",
+   "description": "Zero convenience fee and Rs 100 off on AC class bookings.",
+   "badge": "Rs 100 OFF",
+   "condition": "Min booking Rs 1,000",
+   "validTill": "31 Dec 2026"
+  },
+  {
+   "id": "vande5",
+   "category": "trains",
+   "code": "VANDE5",
+   "title": "5% cashback on Vande Bharat",
+   "description": "Get cashback in your wallet on Vande Bharat Express tickets.",
+   "badge": "5% CASHBACK",
+   "condition": "Max cashback Rs 300",
+   "validTill": "31 Jan 2027"
+  },
+  {
+   "id": "upi200",
+   "category": "flights",
+   "code": "UPI200",
+   "title": "Rs 200 off with UPI payment",
+   "description": "Pay using any UPI app and save extra on flights and hotels.",
+   "badge": "Rs 200 OFF",
+   "condition": "Min booking Rs 2,000",
+   "validTill": "31 Mar 2027"
+  },
+  {
+   "id": "weekend",
+   "category": "hotels",
+   "code": "WEEKEND",
+   "title": "Weekend deal - Rs 1,000 off",
+   "description": "Friday to Sunday stays at partner hotels with an instant discount.",
+   "badge": "Rs 1,000 OFF",
+   "condition": "Min booking Rs 4,000",
+   "validTill": "31 Dec 2026"
+  }
+ ]
+}

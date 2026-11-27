@@ -1,0 +1,109 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6);
+}
+
+.banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 168px;
+    padding: 26px 32px;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+.blue {
+    background: linear-gradient(100deg, #eaf3ff 0%, #d6e8ff 100%);
+}
+
+.orange {
+    background: linear-gradient(100deg, #fff3e5 0%, #ffe2c9 100%);
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 58%;
+}
+
+.tag {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    font-size: 11px;
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.blue .tag {
+    background: rgba(18, 100, 214, 0.12);
+    color: var(--primary);
+}
+
+.orange .tag {
+    background: rgba(255, 138, 0, 0.16);
+    color: var(--secondary-dark);
+}
+
+.title {
+    margin-bottom: 4px;
+    font-size: clamp(20px, 2.2vw, 26px);
+    letter-spacing: -0.3px;
+}
+
+.text {
+    margin: 0 0 16px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.media {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 55%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
+}
+
+.image {
+    object-fit: cover;
+}
+
+@media (max-width: 991px) {
+    .banner {
+        padding: 22px 22px;
+    }
+
+    .content {
+        max-width: 66%;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+
+    .content {
+        max-width: 70%;
+    }
+}
+
+@media (max-width: 480px) {
+    .media {
+        width: 60%;
+        opacity: 0.45;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+}

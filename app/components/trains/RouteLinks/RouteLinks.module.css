@@ -1,0 +1,96 @@
+.section {
+    padding-bottom: var(--space-12);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+    padding: 16px 20px 14px;
+    border: 1px solid #cfe2f5;
+    border-radius: var(--radius-sm);
+    background: var(--bg-blue);
+    color: inherit;
+    transition: var(--transition);
+}
+
+.card:hover {
+    color: inherit;
+    border-color: var(--primary);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-2px);
+}
+
+.cities {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-dark);
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    line-height: 1.3;
+}
+
+.cities svg {
+    flex-shrink: 0;
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.codes {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.2px;
+}
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: var(--weight-medium);
+    white-space: nowrap;
+}
+
+.cta svg {
+    font-size: 17px;
+    transition: var(--transition);
+}
+
+.card:hover .cta svg {
+    transform: translateX(4px);
+}
+
+@media (max-width: 991px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .section {
+        padding-bottom: var(--space-10);
+    }
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-3);
+    }
+}

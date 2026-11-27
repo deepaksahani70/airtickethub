@@ -1,0 +1,503 @@
+.header {
+    position: relative;
+    z-index: var(--z-header);
+    width: 100%;
+    height: 76px;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.headerInner {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    color: var(--navy);
+}
+
+.logoMark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: var(--primary);
+    font-size: 31px;
+    transform: rotate(-8deg);
+}
+
+.logoText {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logoText strong {
+    color: var(--navy);
+    font-family: var(--font-heading), sans-serif;
+    font-size: 20px;
+    font-weight: var(--weight-extrabold);
+    letter-spacing: -0.6px;
+}
+
+.logoText small {
+    margin-top: 4px;
+    color: var(--secondary);
+    font-size: 9px;
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.2px;
+}
+
+/* =========================
+   DESKTOP NAV
+========================= */
+
+.desktopNav {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+    margin-left: auto;
+    margin-right: 82px;
+}
+
+.navLink {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 15px;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    white-space: nowrap;
+}
+
+.navLink::after {
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    bottom: 14px;
+    height: 2px;
+    content: "";
+    background: var(--secondary);
+    transform: scaleX(0);
+    transition: var(--transition);
+}
+
+.navLink:hover {
+    color: var(--primary);
+}
+
+.navLink:hover::after {
+    transform: scaleX(1);
+}
+
+/* =========================
+   RIGHT AREA
+========================= */
+
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+/* =========================
+   CURRENCY
+========================= */
+
+.currency {
+    position: relative;
+}
+
+.currencyTrigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 38px;
+    padding: 0 5px;
+    background: transparent;
+    color: var(--text-light);
+    font-size: 12px;
+    font-weight: var(--weight-medium);
+}
+
+.currencyTrigger:hover {
+    color: var(--primary);
+}
+
+.currencyTrigger svg {
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.flag {
+    width: 20px;
+    height: 14px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.rotate {
+    transform: rotate(180deg);
+}
+
+/* =========================
+   CURRENCY DROPDOWN
+========================= */
+
+.currencyDropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: -10px;
+    width: 245px;
+    padding: 8px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    animation: dropdownIn 0.2s ease;
+}
+
+.currencyTitle {
+    padding: 8px 10px 10px;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.currencyOption {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 48px;
+    gap: 11px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    text-align: left;
+}
+
+.currencyOption:hover {
+    background: var(--primary-light);
+}
+
+.currencySelected {
+    background: var(--primary-soft);
+}
+
+.optionFlag {
+    width: 24px;
+    height: 16px;
+    object-fit: cover;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.currencyInfo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 2px;
+}
+
+.currencyInfo strong {
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+}
+
+.currencyInfo small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.check {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: var(--weight-bold);
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login {
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    white-space: nowrap;
+}
+
+.login:hover {
+    color: var(--primary);
+}
+
+/* =========================
+   SIGN UP
+========================= */
+
+.signup {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 67px;
+    height: 38px;
+    padding: 0 17px;
+    border-radius: var(--radius-pill);
+    background: var(--primary);
+    color: var(--text-white);
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+    transition: var(--transition);
+}
+
+.signup:hover {
+    background: var(--primary-dark);
+    color: var(--text-white);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* =========================
+   MOBILE BUTTON
+========================= */
+
+.menuButton {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-sm);
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 23px;
+}
+
+/* =========================
+   MOBILE OVERLAY
+========================= */
+
+.mobileOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-overlay);
+    background: rgba(10, 31, 51, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.mobileOverlayActive {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =========================
+   MOBILE SIDEBAR
+========================= */
+
+.mobileSidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    width: min(88%, 360px);
+    height: 100dvh;
+    padding: 20px;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-xl);
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+}
+
+.mobileSidebarOpen {
+    transform: translateX(0);
+}
+
+.mobileHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.closeButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-light);
+    color: var(--text-dark);
+    font-size: 22px;
+}
+
+/* =========================
+   MOBILE NAV
+========================= */
+
+.mobileNav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 0;
+}
+
+.mobileNavLink {
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+    padding: 0 14px;
+    border-radius: var(--radius-sm);
+    color: var(--text-dark);
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+}
+
+.mobileNavLink:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.mobileActions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-light);
+}
+
+.mobileLogin,
+.mobileSignup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-semibold);
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.mobileLogin {
+    border: 1px solid var(--border);
+    color: var(--text-dark);
+}
+
+.mobileSignup {
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes dropdownIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+    .desktopNav {
+        margin-right: 30px;
+    }
+
+    .navLink {
+        padding: 0 9px;
+    }
+
+    .navLink::after {
+        left: 9px;
+        right: 9px;
+    }
+
+    .headerRight {
+        gap: 13px;
+    }
+}
+
+@media (max-width: 991px) {
+    .header {
+        height: 68px;
+    }
+
+    .headerInner {
+        justify-content: space-between;
+    }
+
+    .desktopNav,
+    .currency,
+    .login,
+    .signup {
+        display: none;
+    }
+
+    .menuButton {
+        display: inline-flex;
+    }
+
+    .logoText strong {
+        font-size: 18px;
+    }
+
+    .logoMark {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 64px;
+    }
+
+    .headerInner {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .logoText strong {
+        font-size: 17px;
+    }
+
+    .logoText small {
+        font-size: 8px;
+    }
+
+    .logoMark {
+        font-size: 26px;
+    }
+}

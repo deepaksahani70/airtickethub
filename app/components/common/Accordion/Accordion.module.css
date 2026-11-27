@@ -1,0 +1,167 @@
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.item:hover {
+    border-color: var(--border-dark);
+}
+
+.item[data-state="open"] {
+    border-color: rgba(18, 100, 214, 0.45);
+    box-shadow: var(--shadow-sm);
+}
+
+/* reset the global h1-h6 look */
+.heading {
+    margin: 0;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    letter-spacing: 0;
+    line-height: inherit;
+}
+
+.trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: 18px 20px;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-dark);
+    text-align: left;
+}
+
+.trigger:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.title {
+    font-family: var(--font-heading), sans-serif;
+    font-size: 15.5px;
+    font-weight: var(--weight-semibold);
+    line-height: 1.45;
+    transition: color 0.3s ease;
+}
+
+.trigger:hover .title,
+.trigger[data-state="open"] .title {
+    color: var(--primary);
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 18px;
+    transition:
+        transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.trigger[data-state="open"] .icon {
+    background: var(--primary);
+    color: var(--text-white);
+    transform: rotate(135deg);
+}
+
+/* Radix measures the content and exposes its height as a CSS variable */
+.panel {
+    overflow: hidden;
+}
+
+.panel[data-state="open"] {
+    animation: slideDown 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.panel[data-state="closed"] {
+    animation: slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.content {
+    padding: 0 20px 20px;
+}
+
+.content p {
+    margin: 0 0 12px;
+    color: var(--text);
+    font-size: 14.5px;
+    line-height: 1.75;
+}
+
+.content p:last-child {
+    margin-bottom: 0;
+}
+
+@keyframes slideDown {
+    from {
+        height: 0;
+        opacity: 0;
+    }
+
+    to {
+        height: var(--radix-accordion-content-height);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        height: var(--radix-accordion-content-height);
+        opacity: 1;
+    }
+
+    to {
+        height: 0;
+        opacity: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .trigger {
+        padding: 16px;
+    }
+
+    .content {
+        padding: 0 16px 16px;
+    }
+
+    .title {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .item,
+    .title,
+    .icon {
+        transition: none;
+    }
+
+    .panel[data-state="open"],
+    .panel[data-state="closed"] {
+        animation: none;
+    }
+}

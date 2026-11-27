@@ -1,0 +1,110 @@
+/* Boxed field used by the hotel search: label (small icon) on top, value below */
+
+.wrapper {
+    position: relative;
+    min-width: 0;
+}
+
+.field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    height: 68px;
+    padding: 0 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--input-radius);
+    background: var(--bg-white);
+    text-align: left;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.field:hover {
+    border-color: var(--border-dark);
+}
+
+.fieldOpen,
+.field:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(18, 100, 214, 0.1);
+}
+
+.field:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-light);
+    font-size: 12px;
+    font-weight: var(--weight-medium);
+    line-height: 1;
+}
+
+.labelIcon {
+    display: inline-flex;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.value {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.valueIcon {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.text {
+    overflow: hidden;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    line-height: 1.3;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.placeholder {
+    color: var(--text-placeholder);
+    font-weight: var(--weight-regular);
+}
+
+.input {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+}
+
+.input::placeholder {
+    color: var(--text-placeholder);
+    font-weight: var(--weight-regular);
+}
+
+.chevron {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    color: var(--text-light);
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+}

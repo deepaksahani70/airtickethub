@@ -1,0 +1,137 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-card);
+    color: inherit;
+    transition: var(--transition);
+}
+
+.card:hover {
+    color: inherit;
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--gradient-primary);
+}
+
+.image {
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.card:hover .image {
+    transform: scale(1.06);
+}
+
+.shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 31, 51, 0) 50%, rgba(10, 31, 51, 0.7) 100%);
+}
+
+.codes {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.3px;
+}
+
+.codes svg {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 14px 16px 16px;
+}
+
+.route {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: var(--weight-bold);
+    letter-spacing: 0;
+    line-height: 1.35;
+}
+
+.route svg {
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+.meta {
+    margin: 4px 0 0;
+    color: var(--text-light);
+    font-size: 12.5px;
+}
+
+.footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.price small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.price strong {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: var(--weight-bold);
+}
+
+.arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 17px;
+    transition: var(--transition);
+}
+
+.card:hover .arrow {
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+.noImage {
+    background: var(--gradient-primary);
+}
