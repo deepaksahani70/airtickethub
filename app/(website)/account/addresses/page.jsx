@@ -8,6 +8,6 @@ const Page = () => (
     <AccountShell>
         <SavedItems />
     </AccountShell>
-); mnkio
+);
 
 export default Page;
