@@ -1,0 +1,57 @@
+{
+    "_note": "DUMMY bookings. Replace with API data, keep these fields.",
+    "bookings": [
+        {
+            "id": "TVB12345678",
+            "type": "flight",
+            "status": "confirmed",
+            "title": "Delhi \u2192 Mumbai",
+            "date": "2026-12-12",
+            "travellers": "1 Adult",
+            "detail": "IndiGo | 6E-217",
+            "amount": 4650
+        },
+        {
+            "id": "HTL87654321",
+            "type": "hotel",
+            "status": "confirmed",
+            "title": "Grand Palace Goa",
+            "date": "2026-12-14",
+            "endDate": "2026-12-16",
+            "travellers": "2 Adults",
+            "detail": "Goa",
+            "amount": 12999
+        },
+        {
+            "id": "TRN11223344",
+            "type": "train",
+            "status": "upcoming",
+            "title": "Mumbai Central \u2192 New Delhi",
+            "date": "2026-12-19",
+            "travellers": "1 Adult",
+            "detail": "Rajdhani Express \u2022 12952",
+            "amount": 865
+        },
+        {
+            "id": "TVB55667788",
+            "type": "flight",
+            "status": "completed",
+            "title": "Bengaluru \u2192 Hyderabad",
+            "date": "2026-10-03",
+            "travellers": "2 Adults",
+            "detail": "Air India | AI-542",
+            "amount": 7820
+        },
+        {
+            "id": "HTL99887766",
+            "type": "hotel",
+            "status": "cancelled",
+            "title": "Heritage Haveli Jaipur",
+            "date": "2026-11-08",
+            "endDate": "2026-11-10",
+            "travellers": "2 Adults",
+            "detail": "Jaipur",
+            "amount": 9400
+        }
+    ]
+}

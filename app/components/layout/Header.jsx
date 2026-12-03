@@ -5,8 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import {
     RiArrowDownSLine,
     RiFlightTakeoffLine,
-    RiHotelLine,
-    RiTrainLine,
     RiMenuLine,
     RiCloseLine,
 } from "react-icons/ri";
@@ -94,7 +92,7 @@ const Header = () => {
         },
         {
             label: "My Bookings",
-            href: "/account/bookings",
+            href: "/account",
         },
     ];
 

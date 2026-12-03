@@ -1,0 +1,229 @@
+.layout {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: var(--space-6);
+    align-items: start;
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-14);
+}
+
+.gate {
+    min-height: 360px;
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-14);
+}
+
+.content {
+    min-width: 0;
+}
+
+.side {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xs);
+}
+
+.profile {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: center;
+    padding-bottom: var(--space-3);
+    text-align: center;
+}
+
+.avatarWrap {
+    position: relative;
+    display: block;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    width: 96px;
+    height: 96px;
+    font-size: var(--font-2xl);
+    font-weight: var(--weight-bold);
+    color: var(--primary);
+    background: var(--primary-light);
+    border: 4px solid var(--bg-white);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--primary-light);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.camera {
+    position: absolute;
+    right: 2px;
+    bottom: 4px;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: var(--navy);
+    background: var(--bg-white);
+    border-radius: 50%;
+    box-shadow: var(--shadow-sm);
+}
+
+.name {
+    display: block;
+    font-size: var(--font-lg);
+    color: var(--text-dark);
+}
+
+.contact {
+    display: block;
+    font-size: var(--font-sm);
+    color: var(--text-light);
+    word-break: break-all;
+}
+
+.menu {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    height: 44px;
+    padding: 0 var(--space-3);
+    font: inherit;
+    font-size: var(--font-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--text);
+    text-align: left;
+    background: none;
+    border: 0;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.link svg:first-child {
+    color: var(--primary);
+}
+
+.link:hover {
+    background: var(--bg-section);
+}
+
+.active,
+.active:hover {
+    color: var(--text-white);
+    background: var(--primary);
+}
+
+.active svg:first-child {
+    color: var(--text-white);
+}
+
+/* arrows only in the mobile list, like the design */
+.chevron {
+    display: none;
+    margin-left: auto;
+}
+
+.help {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: center;
+    padding: var(--space-5) var(--space-4);
+    text-align: center;
+    color: var(--primary);
+    background: var(--primary-soft);
+    border-radius: var(--radius-md);
+}
+
+.help strong {
+    font-size: var(--font-md);
+    color: var(--text-dark);
+}
+
+.help p {
+    margin: 0 0 var(--space-2);
+    font-size: var(--font-xs);
+    color: var(--text-light);
+}
+
+.help :global(.btn) {
+    gap: var(--space-2);
+    height: 40px;
+    padding: 0 var(--space-4);
+    font-size: var(--font-sm);
+}
+
+@media (max-width: 899px) {
+    .layout {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: var(--space-5);
+    }
+
+    /* phone: profile card and menu are two separate cards */
+    .side {
+        padding: 0;
+        background: none;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .profile,
+    .nav {
+        padding: var(--space-4);
+        background: var(--bg-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-xs);
+    }
+
+    .nav {
+        padding: var(--space-2);
+    }
+
+    .profile {
+        grid-template-columns: auto 1fr;
+        justify-items: start;
+        text-align: left;
+        align-items: center;
+    }
+
+    .avatar {
+        width: 64px;
+        height: 64px;
+        font-size: var(--font-lg);
+    }
+
+    .camera {
+        right: -2px;
+        bottom: -2px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .chevron {
+        display: block;
+    }
+
+    /* inner pages on phone: only the profile card, then the page */
+    .inner .nav {
+        display: none;
+    }
+
+    .help {
+        display: none;
+    }
+}

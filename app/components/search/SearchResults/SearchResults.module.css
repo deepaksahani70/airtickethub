@@ -165,7 +165,6 @@
     grid-template-columns: 260px minmax(0, 1fr);
 }
 
-
 /* ---- responsive ---- */
 @media (max-width: 1199px) {
     .layout {
