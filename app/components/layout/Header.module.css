@@ -1,5 +1,6 @@
 .header {
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: var(--z-header);
     width: 100%;
     height: 76px;
@@ -235,7 +236,15 @@
    LOGIN
 ========================= */
 
+.login,
+.signup {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
 .login {
+    background: none;
     color: var(--navy);
     font-size: 13px;
     font-weight: var(--weight-semibold);
@@ -244,6 +253,27 @@
 
 .login:hover {
     color: var(--primary);
+}
+
+/* logged-in profile photo */
+.avatar {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    width: 40px;
+    height: 40px;
+    color: var(--primary);
+    font-size: 15px;
+    font-weight: var(--weight-bold);
+    line-height: 1;
+    background: var(--primary-light);
+    border-radius: 50%;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 /* =========================
@@ -278,6 +308,10 @@
 
 .menuButton {
     display: none;
+    flex-shrink: 0;
+    margin-right: 6px;
+    border: 0;
+    cursor: pointer;
     align-items: center;
     justify-content: center;
     width: 40px;
@@ -314,8 +348,8 @@
 .mobileSidebar {
     position: fixed;
     top: 0;
-    right: 0;
-    z-index: 9999;
+    left: 0;
+    z-index: calc(var(--z-overlay) + 1);
     display: flex;
     flex-direction: column;
     width: min(88%, 360px);
@@ -323,7 +357,7 @@
     padding: 20px;
     background: var(--bg-white);
     box-shadow: var(--shadow-xl);
-    transform: translateX(100%);
+    transform: translateX(-100%);
     transition: transform 0.35s ease;
 }
 
@@ -389,6 +423,10 @@
 
 .mobileLogin,
 .mobileSignup {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+    background: none;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -396,9 +434,6 @@
     border-radius: var(--radius-sm);
     font-size: var(--font-sm);
     font-weight: var(--weight-semibold);
-    border: 0;
-    cursor: pointer;
-    font-family: inherit;
 }
 
 .mobileLogin {
@@ -431,6 +466,10 @@
    RESPONSIVE
 ========================= */
 
+.tabBar {
+    display: none;
+}
+
 @media (max-width: 1100px) {
     .desktopNav {
         margin-right: 30px;
@@ -452,22 +491,46 @@
 
 @media (max-width: 991px) {
     .header {
-        height: 68px;
+        height: 64px;
     }
 
-    .headerInner {
-        justify-content: space-between;
-    }
-
+    /* phone: [menu] logo ............ [currency] [Login | photo] */
     .desktopNav,
-    .currency,
-    .login,
     .signup {
         display: none;
     }
 
     .menuButton {
         display: inline-flex;
+    }
+
+    .headerRight {
+        gap: 8px;
+        margin-left: auto;
+    }
+
+    .currencyDropdown {
+        right: 0;
+    }
+
+    .login {
+        display: inline-flex;
+        align-items: center;
+        height: 36px;
+        padding: 0 16px;
+        color: var(--text-white);
+        font-size: 12px;
+        background: var(--primary);
+        border-radius: var(--radius-pill);
+    }
+
+    .login:hover {
+        color: var(--text-white);
+    }
+
+    .avatar {
+        width: 38px;
+        height: 38px;
     }
 
     .logoText strong {
@@ -477,6 +540,52 @@
     .logoMark {
         font-size: 28px;
     }
+
+    /* fixed bottom bar: Home / Search / Booking / Account */
+    .tabBar {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: var(--z-header);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        padding-bottom: env(safe-area-inset-bottom);
+        background: var(--bg-white);
+        border-top: 1px solid var(--border-light);
+        box-shadow: 0 -4px 16px rgba(10, 31, 51, 0.06);
+    }
+
+    /* keep page content / footer above the bar */
+    :global(body) {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom));
+    }
+}
+
+.tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    height: 64px;
+    padding: 0;
+    color: var(--text-light);
+    font: inherit;
+    font-size: 11px;
+    font-weight: var(--weight-medium);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.tab svg {
+    font-size: 24px;
+}
+
+.tabActive {
+    color: var(--primary);
+    font-weight: var(--weight-bold);
 }
 
 @media (max-width: 480px) {
@@ -485,8 +594,12 @@
     }
 
     .headerInner {
-        padding-left: 14px;
-        padding-right: 14px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .logoText small {
+        display: none;
     }
 
     .logoText strong {

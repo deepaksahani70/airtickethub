@@ -97,7 +97,6 @@ const HotelSearchForm = () => {
             children: String(guests.children),
         });
         if (destination.type === "hotel") params.set("hotel", destination.id);
-
         router.push(`/hotels/search?${params.toString()}`);
     };
 

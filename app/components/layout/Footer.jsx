@@ -57,7 +57,6 @@ const Footer = () => {
                         Your trusted travel partner for flights, hotels and train
                         bookings. Explore the world with ease and confidence.
                     </p>
-
                     <div className={styles.socials}>
                         {SOCIALS.map(({ label, Icon }) => (
                             <a key={label} href="#" aria-label={label} className={styles.social}>
@@ -143,5 +142,4 @@ const Footer = () => {
         </footer>
     );
 };
-
 export default Footer;
