@@ -21,9 +21,13 @@
 @media (max-width: 991px) {
     .layout {
         grid-template-columns: minmax(0, 1fr);
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
     }
 
     .aside {
         position: static;
+        width: 100%;
     }
 }

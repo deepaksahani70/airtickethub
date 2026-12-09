@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import { RiAddLine, RiArmchairLine, RiSubtractLine, RiTicket2Line, RiUserLine } from "react-icons/ri";
-import ChoiceCards from "../../details/ChoiceCards";
-import DetailLayout from "../../details/DetailLayout";
-import DetailSection from "../../details/DetailSection";
-import PriceSummary from "../../details/PriceSummary";
+import ChoiceCards from "../../details/ChoiceCards/ChoiceCards";
+import DetailLayout from "../../details/DetailLayout/DetailLayout";
+import DetailSection from "../../details/DetailSection/DetailSection";
+import PriceSummary from "../../details/PriceSummary/PriceSummary";
 import { trainFare } from "../../../../lib/utils/fareCalc";
 import styles from "./TrainBooking.module.css";
 

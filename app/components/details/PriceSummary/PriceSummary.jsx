@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { formatINR } from "../../../lib/utils/formatCurrency";
+import { formatINR } from "../../../../lib/utils/formatCurrency";
 import styles from "./PriceSummary.module.css";
 
 /*

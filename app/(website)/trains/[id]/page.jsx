@@ -1,9 +1,9 @@
 import { RiCalendarCheckLine, RiFileList3Line, RiRestaurant2Line, RiRouteLine, RiSpeedLine, RiTrainLine } from "react-icons/ri";
 import Accordion from "@/app/components/common/Accordion/Accordion";
 import EmptyState from "@/app/components/common/EmptyState/EmptyState";
-import DetailSection from "@/app/components/details/DetailSection";
-import InfoGrid from "@/app/components/details/InfoGrid";
-import VerticalTimeline from "@/app/components/details/VerticalTimeline";
+import DetailSection from "@/app/components/details/DetailSection/DetailSection";
+import InfoGrid from "@/app/components/details/InfoGrid/InfoGrid";
+import VerticalTimeline from "@/app/components/details/VerticalTimeline/VerticalTimeline";
 import ResultsBanner from "@/app/components/search/ResultsBanner/ResultsBanner";
 import TrainBooking from "@/app/components/trains/TrainBooking/TrainBooking";
 import {

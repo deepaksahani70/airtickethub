@@ -1,6 +1,6 @@
 "use client";
 
-import { formatINR } from "../../../lib/utils/formatCurrency";
+import { formatINR } from "../../../../lib/utils/formatCurrency";
 import styles from "./ChoiceCards.module.css";
 
 /*

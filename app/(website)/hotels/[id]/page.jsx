@@ -1,7 +1,7 @@
 import { RiCheckLine, RiFileList3Line, RiMapPinRangeLine, RiSparklingLine } from "react-icons/ri";
 import Accordion from "@/app/components/common/Accordion/Accordion";
 import EmptyState from "@/app/components/common/EmptyState/EmptyState";
-import DetailSection from "@/app/components/details/DetailSection";
+import DetailSection from "@/app/components/details/DetailSection/DetailSection";
 import HotelBooking from "@/app/components/hotels/HotelBooking/HotelBooking";
 import HotelOverview from "@/app/components/hotels/HotelOverview/HotelOverview";
 import ResultsBanner from "@/app/components/search/ResultsBanner/ResultsBanner";

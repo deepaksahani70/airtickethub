@@ -1,6 +1,6 @@
 import { RiMapPin2Line, RiStarFill } from "react-icons/ri";
-import PhotoGallery from "../../details/PhotoGallery";
-import DetailSection from "../../details/DetailSection";
+import PhotoGallery from "../../details/PhotoGallery/PhotoGallery";
+import DetailSection from "../../details/DetailSection/DetailSection";
 import styles from "./HotelOverview.module.css";
 
 // Top card of the hotel details page. hotel / description / highlights come from getHotelById()

@@ -1,5 +1,5 @@
 import { RiPlaneLine } from "react-icons/ri";
-import VerticalTimeline from "../../details/VerticalTimeline";
+import VerticalTimeline from "../../details/VerticalTimeline/VerticalTimeline";
 import { formatDuration } from "../../../../lib/utils/timeUtils";
 import { fromISODate } from "../../../../lib/utils/dateHelpers";
 import { formatLongDay } from "../../../../lib/utils/searchHelpers";

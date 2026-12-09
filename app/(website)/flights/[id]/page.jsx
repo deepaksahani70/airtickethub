@@ -1,10 +1,10 @@
 import { RiBriefcase4Line, RiFileList3Line, RiLuggageDepositLine, RiRestaurant2Line, RiRouteLine, RiShieldCheckLine } from "react-icons/ri";
 import Accordion from "@/app/components/common/Accordion/Accordion";
 import EmptyState from "@/app/components/common/EmptyState/EmptyState";
-import DetailLayout from "@/app/components/details/DetailLayout";
-import DetailSection from "@/app/components/details/DetailSection";
-import InfoGrid from "@/app/components/details/InfoGrid";
-import PriceSummary from "@/app/components/details/PriceSummary";
+import DetailLayout from "@/app/components/details/DetailLayout/DetailLayout";
+import DetailSection from "@/app/components/details/DetailSection/DetailSection";
+import InfoGrid from "@/app/components/details/InfoGrid/InfoGrid";
+import PriceSummary from "@/app/components/details/PriceSummary/PriceSummary";
 import FlightItinerary from "@/app/components/flights/FlightItinerary/FlightItinerary";
 import ResultsBanner from "@/app/components/search/ResultsBanner/ResultsBanner";
 import {
