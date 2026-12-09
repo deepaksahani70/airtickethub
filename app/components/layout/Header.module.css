@@ -554,6 +554,7 @@
         background: var(--bg-white);
         border-top: 1px solid var(--border-light);
         box-shadow: 0 -4px 16px rgba(10, 31, 51, 0.06);
+        border-radius: 15px 15px 0 0;
     }
 
     /* keep page content / footer above the bar */
